@@ -1,6 +1,3 @@
-Here is the README content for your project. You can click the copy button in the top right corner of the code block and paste it directly into your `README.md` file.
-
-```markdown
 # T-REX Fitness Membership Management System
 
 A comprehensive, web-based management system designed specifically for fitness clubs and gyms. Built with PHP and MySQL, this application streamlines the administration of members, trainers, memberships, and workout plans.
@@ -57,4 +54,3 @@ A comprehensive, web-based management system designed specifically for fitness c
 * `/includes` - Reusable layout components (`header.php`, `footer.php`).
 * `/public` - Main application logic, UI pages, and API endpoints (login, dashboard, add/edit forms, search, workouts).
 * `fitness_club.sql` - Database schema and mock data dump.
-```
